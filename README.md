@@ -159,10 +159,6 @@ bash ~/.claude/skills/plan-manager/plan-manager.sh "$(pwd)"
 
 MIT License
 
-## 作者
-
-Created by [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-
 ## 関連リンク
 
 - [Claude Code](https://claude.com/claude-code)
